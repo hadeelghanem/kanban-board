@@ -1,7 +1,7 @@
 # Kanban Board – Project Management System 
 
-This repository contains my team’s solution for the **Kanban Board Project**, part of the Software Project Lab course.  
-The goal of the project was to design and implement a **backend system for a Kanban board** in **C#**, with support for users, boards, tasks, persistence, and logging.
+This repository contains my team’s solution for the **Kanban Board Project**, part of the Intoduction to Software Engineering course.  
+The goal of the project was to design and implement a **backend and frontend system for a Kanban board** in **C#**, with support for users, boards, tasks, persistence, and logging.
 
 ---
 
